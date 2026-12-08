@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "vantix",
+  "version": "${version}",
+  "name": "Vantix",
+  "description": "Klient Fabric z menu ClickGUI, HUD, profilami i 120+ modulami.",
+  "authors": ["Vantix"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.vantix.core.Vantix"] },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
